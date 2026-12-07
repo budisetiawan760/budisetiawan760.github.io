@@ -682,6 +682,19 @@
     color: var(--text-muted);
     line-height: 1.5;
   }
+  /* Portfolio links (whole card is the link) */
+  a.service-card {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+  .service-url {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.78rem;
+    color: var(--accent);
+    margin-top: 0.6rem;
+    word-break: break-all;
+  }
 
   /* Consultation form */
   .consult-wrap {
@@ -1152,6 +1165,70 @@
           </div>
         </div>
       </div>
+
+      <h3 class="section-title" style="font-size:1.4rem;">Portfolio</h3>
+      <p class="section-intro" style="max-width:720px;">
+        Things I shipped and run — live links, click through.
+      </p>
+      <div class="service-grid">
+        <a class="service-card" href="https://3000-agq62j2bdt5tbk4qyb3sjtyvsu.instabox.tech" target="_blank" rel="noopener">
+          <div class="service-title">reanimate-sid</div>
+          <div class="service-desc">
+            Delphi + MySQL 4 retail POS rebuilt as Next.js + Supabase, live with 10 years of
+            migrated transactions.
+          </div>
+          <div class="service-url">3000-agq62j2bdt5tbk4qyb3sjtyvsu.instabox.tech</div>
+        </a>
+        <a class="service-card" href="https://papertrade.roemahkreator.com" target="_blank" rel="noopener">
+          <div class="service-title">PaperTrade</div>
+          <div class="service-desc">
+            Demo trading app: Binance live feed, leveraged positions with SL/TP, borrow engine.
+          </div>
+          <div class="service-url">papertrade.roemahkreator.com</div>
+        </a>
+        <a class="service-card" href="https://capywiki.roemahkreator.com" target="_blank" rel="noopener">
+          <div class="service-title">CapyWiki</div>
+          <div class="service-desc">
+            Capybara Go handbook: game data pipeline from APK dumps to a searchable site.
+          </div>
+          <div class="service-url">capywiki.roemahkreator.com</div>
+        </a>
+        <a class="service-card" href="https://3001-agq62j2bdt5tbk4qyb3sjtyvsu.instabox.tech" target="_blank" rel="noopener">
+          <div class="service-title">k8sgames</div>
+          <div class="service-desc">
+            Kubernetes simulator in the browser: 48 campaign levels, challenges, chaos cases.
+          </div>
+          <div class="service-url">3001-agq62j2bdt5tbk4qyb3sjtyvsu.instabox.tech</div>
+        </a>
+        <a class="service-card" href="https://edu.roemahkreator.com" target="_blank" rel="noopener">
+          <div class="service-title">Kubernetes study reader</div>
+          <div class="service-desc">
+            Pillar 3 study reader: 126 parts, search, copy buttons, reading prefs.
+          </div>
+          <div class="service-url">edu.roemahkreator.com</div>
+        </a>
+        <a class="service-card" href="https://swordmaster.roemahkreator.com" target="_blank" rel="noopener">
+          <div class="service-title">Swordmaster</div>
+          <div class="service-desc">
+            Sword-fighting game with a coin-shop upgrade system.
+          </div>
+          <div class="service-url">swordmaster.roemahkreator.com</div>
+        </a>
+        <a class="service-card" href="https://saham-tracker.roemahkreator.com" target="_blank" rel="noopener">
+          <div class="service-title">Saham tracker</div>
+          <div class="service-desc">
+            IHSG plus a custom equal-weighted index of 383 high-concentration BEI stocks.
+          </div>
+          <div class="service-url">saham-tracker.roemahkreator.com</div>
+        </a>
+        <a class="service-card" href="https://cv-tracker-budi.pages.dev" target="_blank" rel="noopener">
+          <div class="service-title">CV job tracker</div>
+          <div class="service-desc">
+            Daily DevOps/SRE job board: read-only viewer over the live tracker.
+          </div>
+          <div class="service-url">cv-tracker-budi.pages.dev</div>
+        </a>
+      </div>
     </section>
 
     <section id="education" class="content reveal">
@@ -1177,28 +1254,13 @@
 
       <h3 class="section-title" style="font-size:1.4rem;margin-top:3rem;">Certifications</h3>
       <p class="section-intro" style="max-width:720px;">
-        Currently working toward cloud and Kubernetes credentials. This list grows.
+        Earned credentials only — in-progress study isn't listed.
       </p>
       <div class="edu-grid">
         <div class="edu-card">
           <div class="edu-title">Blockchain Developer</div>
           <div class="edu-school">Pelita Bangsa Academy</div>
           <div class="edu-year">Aug &ndash; Dec 2025</div>
-        </div>
-        <div class="edu-card" style="opacity:.72;border-style:dashed;">
-          <div class="edu-title">AWS Certified Cloud Practitioner</div>
-          <div class="edu-school">Amazon Web Services</div>
-          <div class="edu-year">In progress</div>
-        </div>
-        <div class="edu-card" style="opacity:.72;border-style:dashed;">
-          <div class="edu-title">AWS Certified Solutions Architect &ndash; Associate</div>
-          <div class="edu-school">Amazon Web Services</div>
-          <div class="edu-year">Planned</div>
-        </div>
-        <div class="edu-card" style="opacity:.72;border-style:dashed;">
-          <div class="edu-title">Certified Kubernetes Administrator (CKA)</div>
-          <div class="edu-school">CNCF / Linux Foundation</div>
-          <div class="edu-year">Planned</div>
         </div>
       </div>
     </section>
